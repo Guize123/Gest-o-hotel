@@ -1,0 +1,7 @@
+{
+  "name": "Gestão Hotel Village",
+  "description": "Sistema completo para gestão de unidades Nacional Inn, incluindo controle de apartamentos, orçamentos detalhados de manutenção e gestão de equipe.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
